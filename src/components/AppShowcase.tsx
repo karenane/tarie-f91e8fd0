@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
-import appScreen1 from "@/assets/app-screen-1.jpg";
-import appScreen2 from "@/assets/app-screen-2.jpg";
-import appScreen3 from "@/assets/app-screen-3.jpg";
+import splash1 from "@/assets/splash-1.png";
+import splash2 from "@/assets/splash-2.png";
+import splash3 from "@/assets/splash-3.png";
+import splash4 from "@/assets/splash-4.png";
 
 const screens = [
-  { img: appScreen1, label: "Report Issues & Propose Priorities" },
-  { img: appScreen2, label: "Know Your Leaders" },
-  { img: appScreen3, label: "Community Proposals & Voting" },
+  { img: splash1, label: "Bridge the Gap — Connect Citizens & Government" },
+  { img: splash2, label: "Stay Informed — Real-Time Civic Information" },
+  { img: splash3, label: "Know Your Leaders — From Ward to Presidency" },
+  { img: splash4, label: "Community Proposals & Voting" },
 ];
 
 const AppShowcase = () => {
@@ -15,13 +17,13 @@ const AppShowcase = () => {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrent((prev) => (prev + 1) % screens.length);
-    }, 3500);
+    }, 3000);
     return () => clearInterval(timer);
   }, []);
 
   return (
     <div className="flex flex-col items-center">
-      <div className="relative w-56 md:w-64 h-[420px] md:h-[480px] overflow-hidden rounded-3xl shadow-2xl border-4 border-foreground/10 bg-foreground/5">
+      <div className="relative w-60 md:w-72 h-[480px] md:h-[560px] overflow-hidden rounded-[2.5rem] shadow-2xl border-[6px] border-foreground/10 bg-foreground/5">
         {screens.map((s, i) => (
           <img
             key={i}

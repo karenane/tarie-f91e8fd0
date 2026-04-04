@@ -56,17 +56,19 @@ const About = () => {
               "The most critical infrastructure gap in Africa isn't technological. It's governance — and no one is treating it like the{" "}
               <span className="text-gold">engineering problem</span> it actually is."
             </blockquote>
-            <p className="text-primary-foreground/60 text-lg">— Karenane E. Iyakoregha, Founder of Tarie</p>
+            <p className="text-primary-foreground/60 text-lg">— Karenane E. Iyakoregha, Founder of Tarié</p>
           </div>
         </div>
       </section>
 
-      {/* Founder Section */}
+      {/* Founder Section with Video */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 md:px-8">
           <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center max-w-6xl mx-auto">
-            <div className="rounded-2xl overflow-hidden shadow-2xl">
-              <img src={founderPhoto} alt="Karenane E. Iyakoregha, Founder of Tarie" className="w-full h-full object-cover" loading="lazy" width={800} height={1000} />
+            <div className="space-y-6">
+              <div className="rounded-2xl overflow-hidden shadow-2xl">
+                <img src={founderPhoto} alt="Karenane E. Iyakoregha, Founder of Tarié" className="w-full h-auto object-cover" loading="lazy" width={800} height={1000} />
+              </div>
             </div>
             <div>
               <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Who She Is</p>
@@ -80,8 +82,24 @@ const About = () => {
                 I hold a BSc in Political Science from the University of Ibadan, and I spent 7 years designing solutions that served millions across tech ecosystems. What I kept returning to was a question no product sprint could answer: why do the systems meant to govern and develop Africa remain the most neglected infrastructure on the continent?
               </p>
               <p className="text-foreground font-bold text-lg">
-                That question became Tarie.
+                That question became Tarié.
               </p>
+            </div>
+          </div>
+
+          {/* Founder Video */}
+          <div className="max-w-4xl mx-auto mt-16">
+            <h3 className="text-2xl font-black text-foreground mb-6 text-center">Hear From the Founder</h3>
+            <div className="rounded-2xl overflow-hidden shadow-2xl aspect-video bg-foreground/5">
+              <video
+                controls
+                preload="metadata"
+                className="w-full h-full object-cover"
+                poster={founderPhoto}
+              >
+                <source src="/videos/founder-documentary.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </div>
@@ -119,7 +137,7 @@ const About = () => {
           <div className="text-center max-w-2xl mx-auto mb-16">
             <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">The Blueprint</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight">
-              The Five Pillars of Tarie
+              The Five Pillars of Tarié
             </h2>
           </div>
 
@@ -132,7 +150,11 @@ const About = () => {
                   </div>
                   <div>
                     <p className="text-gold font-black text-lg mb-1">{p.num}</p>
-                    <h3 className="text-xl md:text-2xl font-bold text-foreground mb-4">{p.title}</h3>
+                    <h3 className="text-xl md:text-2xl font-bold text-foreground mb-4">
+                      {p.title.includes("Civic Engineers") ? (
+                        <>A New Professional Category: <span className="text-primary italic">Civic Engineers</span></>
+                      ) : p.title}
+                    </h3>
                     <p className="text-muted-foreground leading-relaxed">{p.content}</p>
                   </div>
                 </div>
@@ -151,7 +173,7 @@ const About = () => {
               Development Reimagined
             </h2>
             <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
-              Tarie is a governance innovation initiative built on a simple premise: governance is infrastructure, and infrastructure can be rebuilt. We are modernizing how government operates, how citizens participate, how leaders are developed before they serve and honored after, and how the hard-won lessons of one generation are passed deliberately to the next.
+              Tarié is a governance innovation initiative built on a simple premise: governance is infrastructure, and infrastructure can be rebuilt. We are modernizing how government operates, how citizens participate, how leaders are developed before they serve and honored after, and how the hard-won lessons of one generation are passed deliberately to the next.
             </p>
             <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
               The old trains the young. The young innovates forward. And we measure everything — because we are committed not just to change, but to knowing whether it's actually working.
@@ -171,11 +193,14 @@ const About = () => {
             Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
+              Read on Medium
+            </a>
+            <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
+              Follow on Substack
+            </a>
             <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
-              Join Tarie as a Volunteer
-            </Link>
-            <Link to="/#waitlist" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
-              Join the App Waitlist
+              Join Tarié as a Volunteer
             </Link>
           </div>
         </div>
