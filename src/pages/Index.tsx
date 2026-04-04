@@ -3,9 +3,9 @@ import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import UserGroupSection from "@/components/UserGroupSection";
 import FeaturesSection from "@/components/FeaturesSection";
-import FAQSection from "@/components/FAQSection";
-import WaitlistSection from "@/components/WaitlistSection";
 import DataProtectionBanner from "@/components/DataProtectionBanner";
+import WaitlistSection from "@/components/WaitlistSection";
+import FAQSection from "@/components/FAQSection";
 import Footer from "@/components/Footer";
 
 const Index = () => {
@@ -16,8 +16,8 @@ const Index = () => {
       <AboutSection />
       <UserGroupSection />
       <FeaturesSection />
-      <WaitlistSection />
       <DataProtectionBanner />
+      <WaitlistSection />
       <FAQSection />
       <Footer />
     </div>

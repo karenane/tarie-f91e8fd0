@@ -6,19 +6,17 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   const links = [
-    { label: "About", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "For Citizens", href: "/#citizens" },
     { label: "For Officials", href: "/#officials" },
-    { label: "FAQ", href: "/#faq" },
-    { label: "Contact", href: "/#contact" },
+    { label: "About", href: "/about" },
   ];
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
       <div className="container mx-auto flex items-center justify-between h-16 px-4 md:px-8">
         <Link to="/" className="flex items-center gap-2">
-          <img src={logo} alt="Tarie" className="h-10" />
+          <img src={logo} alt="Tarié" className="h-10" />
         </Link>
 
         {/* Desktop */}
@@ -34,10 +32,10 @@ const Navbar = () => {
               </a>
             )
           )}
-          <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg border-2 border-primary px-4 py-1.5 text-sm font-bold text-primary hover:bg-primary hover:text-primary-foreground transition-colors">
+          <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg border-2 border-primary px-5 py-2 text-sm font-bold text-primary hover:bg-primary hover:text-primary-foreground transition-colors">
             Volunteer
           </Link>
-          <a href="/#waitlist" className="inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2 text-sm font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
+          <a href="/#waitlist" className="inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2 text-sm font-bold text-primary-foreground hover:bg-forest-dark transition-colors ml-1">
             Join Waitlist
           </a>
         </div>
