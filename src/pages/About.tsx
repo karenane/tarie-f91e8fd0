@@ -47,14 +47,14 @@ const About = () => {
     <div className="min-h-screen">
       <Navbar />
 
-      {/* Hero - Quote moved down with more breathing room */}
-      <section className="pt-24 pb-12 md:pt-32 md:pb-16 bg-forest-dark">
+      {/* Hero - Clean minimal style */}
+      <section className="pt-28 pb-16 md:pt-36 md:pb-20 bg-sand">
         <div className="container mx-auto px-4 md:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-6">Founder's Vision</p>
-            <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-primary-foreground leading-tight mb-8">
+            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-6">Founder's Vision</p>
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-foreground leading-tight mb-8">
               Governance systems built for the people,{" "}
-              <span className="text-gold">by the people.</span>
+              <span className="text-primary">by the people.</span>
             </h1>
           </div>
         </div>
