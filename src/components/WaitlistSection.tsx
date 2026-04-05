@@ -44,7 +44,7 @@ const WaitlistSection = () => {
   };
 
   return (
-    <section id="waitlist" className="py-20 md:py-28 bg-primary">
+    <section id="waitlist" className="py-20 md:py-28 bg-sand">
       <div className="container mx-auto px-4 md:px-8">
         <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
           {/* Left - App Preview */}
@@ -55,20 +55,20 @@ const WaitlistSection = () => {
           {/* Right - Form */}
           <div className="order-1 md:order-2">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-3">100% Free • Coming Soon</p>
-            <h2 className="text-3xl md:text-5xl font-black text-primary-foreground leading-tight mb-4">
-              Get Early Access to the Tarie Mobile App
+            <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-4">
+              Get Early Access to the Tarié Mobile App
             </h2>
-            <p className="text-primary-foreground/80 text-lg mb-4 leading-relaxed">
-              The Tarie app is <strong className="text-primary-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
+            <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
+              The Tarié app is <strong className="text-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
             </p>
-            <p className="text-primary-foreground/60 text-sm mb-8">
+            <p className="text-muted-foreground/70 text-sm mb-8">
               Join the waitlist to get early access. Be among the first to experience a new era of civic engagement in Nigeria.
             </p>
 
             {submitted ? (
-              <div className="bg-primary-foreground/10 rounded-xl p-6 border border-primary-foreground/20">
-                <p className="text-primary-foreground text-lg font-bold">🎉 You're on the list!</p>
-                <p className="text-primary-foreground/70 mt-1">We'll notify you when the app is ready. Thank you for believing in a better Nigeria.</p>
+              <div className="bg-primary/10 rounded-xl p-6 border border-primary/20">
+                <p className="text-foreground text-lg font-bold">🎉 You're on the list!</p>
+                <p className="text-muted-foreground mt-1">We'll notify you when the app is ready. Thank you for believing in a better Nigeria.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
@@ -78,19 +78,19 @@ const WaitlistSection = () => {
                   placeholder="Enter your email address"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="flex-1 rounded-lg px-5 py-3.5 bg-primary-foreground/10 border border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/50 focus:outline-none focus:ring-2 focus:ring-gold text-base"
+                  className="flex-1 rounded-lg px-5 py-3.5 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-base"
                 />
                 <button
                   type="submit"
                   disabled={loading}
-                  className="rounded-lg bg-gold px-8 py-3.5 text-base font-bold text-accent-foreground hover:opacity-90 transition-opacity shrink-0 disabled:opacity-50"
+                  className="rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors shrink-0 disabled:opacity-50"
                 >
                   {loading ? "Submitting..." : "Join Waitlist — Free"}
                 </button>
               </form>
             )}
             {error && (
-              <p className="text-red-300 mt-3 text-sm">{error}</p>
+              <p className="text-destructive mt-3 text-sm">{error}</p>
             )}
           </div>
         </div>

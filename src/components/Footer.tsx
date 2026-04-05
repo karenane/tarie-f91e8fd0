@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "@/assets/tarie-logo-new.svg";
+import logo from "@/assets/tarie-logo-new.png";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 const Footer = () => {
@@ -10,11 +10,11 @@ const Footer = () => {
           {/* Brand */}
           <div className="md:col-span-1">
             <img src={logo} alt="Tarié" className="h-12 brightness-0 invert mb-4" />
-            <p className="text-primary-foreground/60 text-sm leading-relaxed mb-4">
-              Modernized governance infrastructure bridging the gap between citizens and government in Nigeria.
+            <p className="text-primary-foreground/60 text-sm leading-relaxed mb-3">
+              Governance systems designed for the people, by the people.
             </p>
-            <p className="text-gold text-xs font-bold uppercase tracking-wider">
-              Built and deployed by Nigerians, for Nigerians.
+            <p className="text-primary-foreground/60 text-sm leading-relaxed mb-4">
+              Building a better Nigeria, one connection at a time.
             </p>
           </div>
 
@@ -24,8 +24,8 @@ const Footer = () => {
             <div className="flex flex-col gap-2">
               <Link to="/about" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">About Us</Link>
               <Link to="/services" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Our Services</Link>
+              <Link to="/for-officials" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">For Officials</Link>
               <a href="/#citizens" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">For Citizens</a>
-              <a href="/#officials" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">For Officials</a>
               <a href="/#features" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">App Features</a>
               <a href="/#faq" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">FAQ</a>
             </div>
@@ -68,10 +68,10 @@ const Footer = () => {
 
         <div className="mt-12 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-primary-foreground/40">
-            © {new Date().getFullYear()} Tarié. All rights reserved.
+            © {new Date().getFullYear()} Tarié. All rights reserved. 🇳🇬 Built and deployed by Nigerians, for Nigerians.
           </p>
           <p className="text-sm text-primary-foreground/40 text-center md:text-right">
-            🇳🇬 Built and deployed by Nigerians, for Nigerians. Building a better Nigeria, one connection at a time.
+            Building a better Nigeria, one connection at a time.
           </p>
         </div>
       </div>

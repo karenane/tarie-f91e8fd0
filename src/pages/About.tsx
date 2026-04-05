@@ -47,17 +47,27 @@ const About = () => {
     <div className="min-h-screen">
       <Navbar />
 
-      {/* Hero Quote */}
-      <section className="pt-24 pb-16 md:pt-32 md:pb-20 bg-forest-dark">
+      {/* Hero - Quote moved down with more breathing room */}
+      <section className="pt-24 pb-12 md:pt-32 md:pb-16 bg-forest-dark">
         <div className="container mx-auto px-4 md:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-8">Founder's Vision</p>
-            <blockquote className="text-2xl md:text-4xl lg:text-5xl font-black text-primary-foreground leading-tight mb-8">
-              "The most critical infrastructure gap in Africa isn't technological. It's governance — and no one is treating it like the{" "}
-              <span className="text-gold">engineering problem</span> it actually is."
-            </blockquote>
-            <p className="text-primary-foreground/60 text-lg">— Karenane E. Iyakoregha, Founder of Tarié</p>
+            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-6">Founder's Vision</p>
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-primary-foreground leading-tight mb-8">
+              Governance systems built for the people,{" "}
+              <span className="text-gold">by the people.</span>
+            </h1>
           </div>
+        </div>
+      </section>
+
+      {/* Quote block */}
+      <section className="py-12 md:py-16 bg-sand">
+        <div className="container mx-auto px-4 md:px-8">
+          <blockquote className="max-w-3xl mx-auto text-center text-xl md:text-2xl lg:text-3xl font-black text-foreground leading-snug">
+            "The most critical infrastructure gap in Africa isn't technological. It's governance — and no one is treating it like the{" "}
+            <span className="text-primary">systems problem</span> it actually is."
+          </blockquote>
+          <p className="text-center text-muted-foreground mt-6 text-lg">— Karenane E. Iyakoregha, Founder of Tarié</p>
         </div>
       </section>
 
@@ -87,10 +97,10 @@ const About = () => {
             </div>
           </div>
 
-          {/* Founder Video */}
-          <div className="max-w-4xl mx-auto mt-16">
+          {/* Founder Video - Mobile frame */}
+          <div className="max-w-sm mx-auto mt-16">
             <h3 className="text-2xl font-black text-foreground mb-6 text-center">Hear From the Founder</h3>
-            <div className="rounded-2xl overflow-hidden shadow-2xl aspect-video bg-foreground/5">
+            <div className="rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
               <video
                 controls
                 preload="metadata"

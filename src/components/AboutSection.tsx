@@ -9,16 +9,16 @@ const AboutSection = () => {
         {/* Main about text */}
         <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center mb-20">
           <div>
-            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">About Tarié</p>
+            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Your Catalyst for Change</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-6">
-              Your catalyst
-              <br />for change
+              Modernizing governance
+              <br />infrastructure
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Nigeria's governance was built on frameworks inherited over 80 years ago — post or pre colonialism systems that most leaders were born into. Tarié is the digital infrastructure that modernizes how citizens and government connect, communicate, and collaborate.
+              Nigeria's governance systems were built on frameworks inherited over 80 years ago—colonial and post-colonial structures that shaped how citizens and leaders were born into power. These systems were never designed for modern civic participation.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              We're building a two-way platform where citizens can propose and discuss community priorities, while government officials communicate directly to the people they serve. No more invisible communities. No more unheard voices.
+              Tarié is modernizing governance infrastructure. We're building a two-way platform modernizing how citizens and government connect, communicate, and collaborate.
             </p>
             <p className="font-bold text-foreground text-lg">
               Uncompromising civic engagement. Direct communication. Governance that fits your community.
