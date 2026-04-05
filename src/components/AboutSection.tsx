@@ -20,9 +20,7 @@ const AboutSection = () => {
             <p className="text-muted-foreground leading-relaxed mb-6">
               Tarié is modernizing governance infrastructure. We're building a two-way platform modernizing how citizens and government connect, communicate, and collaborate.
             </p>
-            <p className="font-bold text-foreground text-lg">
-              Uncompromising civic engagement. Direct communication. Governance that fits your community.
-            </p>
+          </div>
           </div>
           <div className="rounded-2xl overflow-hidden shadow-2xl">
             <img src={citizensImg} alt="Citizens and officials engaged in dialogue" className="w-full h-full object-cover" loading="lazy" width={1024} height={1024} />
