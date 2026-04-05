@@ -137,7 +137,7 @@ const Services = () => {
       <DataProtectionBanner />
 
       {/* CTA */}
-      <section className="py-20 md:py-28 bg-primary">
+      <section className="py-20 md:py-28 bg-sand">
         <div className="container mx-auto px-4 md:px-8 text-center">
           <h2 className="text-3xl md:text-5xl font-black text-primary-foreground leading-tight mb-6">
             Ready to reimagine governance?
