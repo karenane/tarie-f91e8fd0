@@ -1,15 +1,14 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import logo from "@/assets/tarie-logo-new.svg";
+import logo from "@/assets/tarie-logo-new.png";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   const links = [
     { label: "Services", href: "/services" },
-    { label: "For Citizens", href: "/#citizens" },
-    { label: "For Officials", href: "/#officials" },
     { label: "About", href: "/about" },
+    { label: "Who It's For", href: "/#citizens" },
   ];
 
   return (
