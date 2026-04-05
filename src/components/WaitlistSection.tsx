@@ -53,7 +53,7 @@ const WaitlistSection = () => {
             <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
               The Tarié app is <strong className="text-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
             </p>
-            <p className="text-muted-foreground/70 text-sm mb-8">
+            <p className="text-foreground/60 text-sm mb-8">
               Join the waitlist to get early access. Be among the first to experience a new era of civic engagement in Nigeria.
             </p>
 
