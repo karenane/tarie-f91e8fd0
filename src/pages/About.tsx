@@ -71,7 +71,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Founder Section with Video */}
+      {/* Founder Section */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 md:px-8">
           <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center max-w-6xl mx-auto">
@@ -96,20 +96,43 @@ const About = () => {
               </p>
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Founder Video - Mobile frame */}
-          <div className="max-w-sm mx-auto mt-16">
-            <h3 className="text-2xl font-black text-foreground mb-6 text-center">Hear From the Founder</h3>
-            <div className="rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
-              <video
-                controls
-                preload="metadata"
-                className="w-full h-full object-cover"
-                poster={founderPhoto}
-              >
-                <source src="/videos/founder-documentary.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
+      {/* Hear From the Founder + Connect */}
+      <section className="py-16 md:py-20 bg-background border-t border-border">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h3 className="text-2xl md:text-3xl font-black text-foreground mb-8 text-center">Hear From the Founder</h3>
+            <div className="max-w-sm mx-auto mb-12">
+              <div className="rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
+                <video
+                  controls
+                  preload="metadata"
+                  className="w-full h-full object-cover"
+                  poster={founderPhoto}
+                >
+                  <source src="/videos/founder-documentary.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+            <div className="text-center">
+              <h3 className="text-2xl md:text-3xl font-black text-foreground mb-4">Connect With the Founder</h3>
+              <p className="text-muted-foreground text-lg mb-6 max-w-xl mx-auto">
+                Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
+                  Read on Medium
+                </a>
+                <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
+                  Follow on Substack
+                </a>
+                <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
+                  Join as a Volunteer
+                </Link>
+              </div>
             </div>
           </div>
         </div>
