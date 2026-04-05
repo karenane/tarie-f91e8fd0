@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import AppShowcase from "@/components/AppShowcase";
 
 const WaitlistSection = () => {
   const [email, setEmail] = useState("");
@@ -46,14 +45,7 @@ const WaitlistSection = () => {
   return (
     <section id="waitlist" className="py-20 md:py-28 bg-sand">
       <div className="container mx-auto px-4 md:px-8">
-        <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
-          {/* Left - App Preview */}
-          <div className="order-2 md:order-1 flex justify-center">
-            <AppShowcase />
-          </div>
-
-          {/* Right - Form */}
-          <div className="order-1 md:order-2">
+        <div className="max-w-2xl mx-auto text-center">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-3">100% Free • Coming Soon</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-4">
               Get Early Access to the Tarié Mobile App
