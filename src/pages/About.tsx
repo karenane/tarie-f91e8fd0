@@ -218,26 +218,6 @@ const About = () => {
         </div>
       </section>
 
-      {/* Connect */}
-      <section className="py-16 md:py-20 bg-sand">
-        <div className="container mx-auto px-4 md:px-8 text-center">
-          <h3 className="text-2xl md:text-3xl font-black text-foreground mb-4">Connect With the Founder</h3>
-          <p className="text-muted-foreground text-lg mb-6 max-w-xl mx-auto">
-            Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
-              Read on Medium
-            </a>
-            <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
-              Follow on Substack
-            </a>
-            <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
-              Join Tarié as a Volunteer
-            </Link>
-          </div>
-        </div>
-      </section>
 
       <Footer />
     </div>
