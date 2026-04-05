@@ -86,7 +86,8 @@ const Volunteer = () => {
           <div className="max-w-3xl">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">Join Us Now</p>
             <h1 className="text-4xl md:text-6xl font-black text-primary-foreground leading-tight mb-6">
-              Don't just watch governance happen.{" "}
+              Don't just watch governance happen.
+              <br />
               <span className="text-gold">Shape it.</span>
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl leading-relaxed">

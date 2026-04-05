@@ -70,9 +70,6 @@ const Footer = () => {
           <p className="text-sm text-primary-foreground/40">
             © {new Date().getFullYear()} Tarié. All rights reserved. 🇳🇬 Built and deployed by Nigerians, for Nigerians.
           </p>
-          <p className="text-sm text-primary-foreground/40 text-center md:text-right">
-            Building a better Nigeria, one connection at a time.
-          </p>
         </div>
       </div>
     </footer>
