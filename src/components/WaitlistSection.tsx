@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import AppShowcase from "@/components/AppShowcase";
 
 const WaitlistSection = () => {
   const [email, setEmail] = useState("");
@@ -45,45 +46,53 @@ const WaitlistSection = () => {
   return (
     <section id="waitlist" className="py-20 md:py-28 bg-sand">
       <div className="container mx-auto px-4 md:px-8">
-        <div className="max-w-2xl mx-auto text-center">
-          <p className="text-gold font-bold tracking-widest uppercase text-sm mb-3">100% Free • Coming Soon</p>
-          <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-4">
-            Get Early Access to the Tarié Mobile App
-          </h2>
-          <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
-            The Tarié app is <strong className="text-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
-          </p>
-          <p className="text-foreground/60 text-sm mb-8">
-            Join the waitlist to get early access. Be among the first to experience a new era of civic engagement in Nigeria.
-          </p>
+        <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+          {/* Left - App Preview */}
+          <div className="order-2 md:order-1 flex justify-center">
+            <AppShowcase />
+          </div>
 
-          {submitted ? (
-            <div className="bg-primary/10 rounded-xl p-6 border border-primary/20">
-              <p className="text-foreground text-lg font-bold">🎉 You're on the list!</p>
-              <p className="text-muted-foreground mt-1">We'll notify you when the app is ready. Thank you for believing in a better Nigeria.</p>
-            </div>
-          ) : (
-            <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
-              <input
-                type="email"
-                required
-                placeholder="Enter your email address"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="flex-1 rounded-lg px-5 py-3.5 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-base"
-              />
-              <button
-                type="submit"
-                disabled={loading}
-                className="rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors shrink-0 disabled:opacity-50"
-              >
-                {loading ? "Submitting..." : "Join Waitlist — Free"}
-              </button>
-            </form>
-          )}
-          {error && (
-            <p className="text-destructive mt-3 text-sm">{error}</p>
-          )}
+          {/* Right - Form */}
+          <div className="order-1 md:order-2">
+            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-3">100% Free • Coming Soon</p>
+            <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-4">
+              Get Early Access to the Tarié Mobile App
+            </h2>
+            <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
+              The Tarié app is <strong className="text-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
+            </p>
+            <p className="text-muted-foreground/70 text-sm mb-8">
+              Join the waitlist to get early access. Be among the first to experience a new era of civic engagement in Nigeria.
+            </p>
+
+            {submitted ? (
+              <div className="bg-primary/10 rounded-xl p-6 border border-primary/20">
+                <p className="text-foreground text-lg font-bold">🎉 You're on the list!</p>
+                <p className="text-muted-foreground mt-1">We'll notify you when the app is ready. Thank you for believing in a better Nigeria.</p>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
+                <input
+                  type="email"
+                  required
+                  placeholder="Enter your email address"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  className="flex-1 rounded-lg px-5 py-3.5 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-base"
+                />
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors shrink-0 disabled:opacity-50"
+                >
+                  {loading ? "Submitting..." : "Join Waitlist — Free"}
+                </button>
+              </form>
+            )}
+            {error && (
+              <p className="text-destructive mt-3 text-sm">{error}</p>
+            )}
+          </div>
         </div>
       </div>
     </section>
