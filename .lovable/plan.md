@@ -1,43 +1,27 @@
 
 
-## Plan: Home Page, About Page, Navbar & Footer Updates
+## Plan: Home Page & About Page Design Fixes
 
-### 1. Hero Section (`HeroSection.tsx`)
-- Change headline to: **"Governance systems built for the people, by the people."**
-- Change sub-headline to: **"Modernizing how citizens and government connect, communicate, and collaborate."**
-- Remove the "For decades..." paragraph (current line 23-24)
+### 1. Hero Section — Remove App Images (`HeroSection.tsx`)
+- Delete the "Two-part app imagery" block (lines 36-44) showing the two splash screen phone mockups
+- Remove the `splash1` and `splash3` imports (lines 2-3)
+- Hero becomes text-only with background image
 
-### 2. About Section (`AboutSection.tsx`)
-- Update tag line to **"Your Catalyst for Change"** (already present)
-- Replace heading + body copy with the new text: *"Nigeria's governance was built on frameworks inherited over 80 years ago — pre and post colonialism systems that most leaders were born into. Tarié — Development Reimagined aims to reimagine these systems and build governance infrastructure that fosters uncompromising civic engagement and promotes direct communication."*
-- **Remove** the single image (the `citizensImg` in the 2-column grid, lines 27-29)
-- **Remove** the 3-part imagery strip (lines 32-43) — the extra app images before "built for everyone"
-- Convert to single-column text-only layout
+### 2. About Page — Reorder Sections (`About.tsx`)
+Current order: Hero+Quote → Founder Bio + Video/Connect → Problem → Five Pillars → Vision
 
-### 3. Waitlist Section (`WaitlistSection.tsx`)
-- Improve mobile spacing: add more padding on small screens (`px-6`, `gap-8` adjustments) so the form and app carousel breathe better on mobile
+New order: Hero+Quote → Founder Bio → Problem → Video/Connect → Five Pillars → Vision
 
-### 4. About Us Page (`About.tsx`)
-- **Merge hero + quote** into one section: headline *"Modernizing how citizens and government connect, communicate, and collaborate"* with the quote below it in the same block
-- **Side-by-side layout** for "Hear From the Founder" video and "Connect With the Founder" links — move them into a single 2-column grid instead of stacked vertically
+Move the "Video + Connect side by side" grid (lines 94-130) to appear **after** "The Problem" section (after line 158), just before the Five Pillars
 
-### 5. Navbar (`Navbar.tsx`)
-- Reorder links to: **Home** (href `/#citizens`), **Our Services** (`/services`), **About** (`/about`)
-- Rename labels accordingly: "Home" replaces "Who It's For", "Our Services" replaces "Services"
-
-### 6. Footer (`Footer.tsx`)
-- Add **"Development Reimagined"** directly under the Tarié logo (before the taglines)
-- Replace current taglines with: *"Tarié bridges the gap between citizens and government — giving every voice a direct path to the leaders who serve them."*
-- Bottom line: `© 2026 Tarié. All rights reserved. 🇳🇬 Built and deployed by Nigerians, for Nigerians.`
-- Remove the second bottom-line text ("Building a better Nigeria...")
+### 3. About Page — Right-Align Hero + Background Image (`About.tsx`)
+- Change hero text alignment from `text-center` to `text-right`
+- Add a full-bleed background image (reuse `hero-bg.jpg`) with a dark gradient overlay, matching the Home page hero style
+- Change from plain `bg-forest-dark` to a `relative` section with the background image behind it
 
 ### Files Modified
 | File | Change |
 |---|---|
-| `src/components/HeroSection.tsx` | New headline/sub-headline, remove paragraph |
-| `src/components/AboutSection.tsx` | New copy, remove image + 3-part strip |
-| `src/components/WaitlistSection.tsx` | Mobile spacing improvements |
-| `src/pages/About.tsx` | Merge hero+quote, side-by-side video+connect |
-| `src/components/Navbar.tsx` | Reorder: Home, Our Services, About |
-| `src/components/Footer.tsx` | "Development Reimagined" tagline, mission statement, simplified bottom line |
+| `src/components/HeroSection.tsx` | Remove app phone mockups and unused imports |
+| `src/pages/About.tsx` | Reorder: move Video/Connect below Problem; right-align hero with background image |
 
