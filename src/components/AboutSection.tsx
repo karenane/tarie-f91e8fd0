@@ -1,45 +1,19 @@
-import citizensImg from "@/assets/citizens-engage.jpg";
-import splash2 from "@/assets/splash-2.png";
-import splash4 from "@/assets/splash-4.png";
-
 const AboutSection = () => {
   return (
     <section id="about" className="py-20 md:py-28 bg-background">
       <div className="container mx-auto px-4 md:px-8">
-        {/* Main about text */}
-        <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center mb-20">
-          <div>
-            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Your Catalyst for Change</p>
-            <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-6">
-              Modernizing governance
-              <br />infrastructure
-            </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Nigeria's governance systems were built on frameworks inherited over 80 years ago—colonial and post-colonial structures that shaped how citizens and leaders were born into power. These systems were never designed for modern civic participation.
-            </p>
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              Tarié is modernizing governance infrastructure. We're building a two-way platform modernizing how citizens and government connect, communicate, and collaborate.
-            </p>
-            <p className="font-bold text-foreground text-lg">
-              Uncompromising civic engagement. Direct communication. Governance that fits your community.
-            </p>
-          </div>
-          <div className="rounded-2xl overflow-hidden shadow-2xl">
-            <img src={citizensImg} alt="Citizens and officials engaged in dialogue" className="w-full h-full object-cover" loading="lazy" width={1024} height={1024} />
-          </div>
-        </div>
-
-        {/* Three-part imagery strip */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="rounded-2xl overflow-hidden shadow-lg aspect-[4/5]">
-            <img src={citizensImg} alt="Civic engagement" className="w-full h-full object-cover" loading="lazy" />
-          </div>
-          <div className="rounded-2xl overflow-hidden shadow-lg aspect-[4/5]">
-            <img src={splash2} alt="Stay informed with Tarie" className="w-full h-full object-cover" loading="lazy" />
-          </div>
-          <div className="rounded-2xl overflow-hidden shadow-lg aspect-[4/5]">
-            <img src={splash4} alt="Community proposals and voting" className="w-full h-full object-cover" loading="lazy" />
-          </div>
+        <div className="max-w-3xl">
+          <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">Your Catalyst for Change</p>
+          <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-6">
+            Modernizing governance
+            <br />infrastructure
+          </h2>
+          <p className="text-muted-foreground text-lg leading-relaxed mb-6">
+            Nigeria's governance was built on frameworks inherited over 80 years ago — pre and post colonialism systems that most leaders were born into. Tarié — Development Reimagined aims to reimagine these systems and build governance infrastructure that fosters uncompromising civic engagement and promotes direct communication.
+          </p>
+          <p className="font-bold text-foreground text-lg">
+            Uncompromising civic engagement. Direct communication. Governance that fits your community.
+          </p>
         </div>
       </div>
     </section>

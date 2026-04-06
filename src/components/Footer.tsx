@@ -9,12 +9,10 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="md:col-span-1">
-            <img src={logo} alt="Tarié" className="h-12 brightness-0 invert mb-4" />
-            <p className="text-primary-foreground/60 text-sm leading-relaxed mb-3">
-              Governance systems designed for the people, by the people.
-            </p>
+            <img src={logo} alt="Tarié" className="h-12 brightness-0 invert mb-2" />
+            <p className="text-gold font-bold text-sm tracking-wide mb-3">Development Reimagined</p>
             <p className="text-primary-foreground/60 text-sm leading-relaxed mb-4">
-              Building a better Nigeria, one connection at a time.
+              Tarié bridges the gap between citizens and government — giving every voice a direct path to the leaders who serve them.
             </p>
           </div>
 
@@ -66,12 +64,9 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="mt-12 pt-8 border-t border-primary-foreground/10 text-center">
           <p className="text-sm text-primary-foreground/40">
-            © {new Date().getFullYear()} Tarié. All rights reserved. 🇳🇬 Built and deployed by Nigerians, for Nigerians.
-          </p>
-          <p className="text-sm text-primary-foreground/40 text-center md:text-right">
-            Building a better Nigeria, one connection at a time.
+            © 2026 Tarié. All rights reserved. 🇳🇬 Built and deployed by Nigerians, for Nigerians.
           </p>
         </div>
       </div>

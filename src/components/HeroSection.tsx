@@ -17,11 +17,11 @@ const HeroSection = () => {
             Development Reimagined
           </p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-primary-foreground leading-[1.05] mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
-            Modernizing how citizens and government{" "}
-            <span className="text-gold">connect, communicate, and collaborate.</span>
+            Governance systems built for the people,{" "}
+            <span className="text-gold">by the people.</span>
           </h1>
           <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mb-10 leading-relaxed animate-fade-up" style={{ animationDelay: "0.2s" }}>
-            For decades, Nigeria's governance framework remained inherited and unchanged. Tarié bridges the gap between citizens and government — giving every voice a direct path to the leaders who serve them.
+            Modernizing how citizens and government connect, communicate, and collaborate.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.3s" }}>
             <a href="#waitlist" className="inline-flex items-center justify-center rounded-lg bg-gold px-8 py-3.5 text-base font-bold text-accent-foreground hover:opacity-90 transition-opacity">

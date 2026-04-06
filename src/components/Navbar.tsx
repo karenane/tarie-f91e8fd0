@@ -6,9 +6,9 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   const links = [
-    { label: "Services", href: "/services" },
+    { label: "Home", href: "/#citizens" },
+    { label: "Our Services", href: "/services" },
     { label: "About", href: "/about" },
-    { label: "Who It's For", href: "/#citizens" },
   ];
 
   return (
