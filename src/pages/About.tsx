@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import founderPhoto from "@/assets/founder-photo.jpg";
+import heroBg from "@/assets/hero-bg.jpg";
 import { Award, BookOpen, Users, Smartphone, Globe } from "lucide-react";
 
 const pillars = [
@@ -47,16 +48,20 @@ const About = () => {
     <div className="min-h-screen">
       <Navbar />
 
-      {/* Hero + Quote merged */}
-      <section className="pt-24 pb-16 md:pt-32 md:pb-20 bg-forest-dark">
-        <div className="container mx-auto px-4 md:px-8">
-          <div className="max-w-4xl mx-auto text-center">
+      {/* Hero + Quote — right-aligned with background image */}
+      <section className="relative pt-24 pb-16 md:pt-32 md:pb-20">
+        <div className="absolute inset-0">
+          <img src={heroBg} alt="" className="w-full h-full object-cover" width={1920} height={1080} />
+          <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/70 to-forest-dark/40" />
+        </div>
+        <div className="container relative z-10 mx-auto px-4 md:px-8">
+          <div className="max-w-4xl ml-auto text-right">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-6">About Tarié</p>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-primary-foreground leading-tight mb-8">
               Modernizing how citizens and government{" "}
               <span className="text-gold">connect, communicate, and collaborate.</span>
             </h1>
-            <blockquote className="text-xl md:text-2xl font-black text-primary-foreground/80 leading-snug max-w-3xl mx-auto mt-4">
+            <blockquote className="text-xl md:text-2xl font-black text-primary-foreground/80 leading-snug max-w-3xl ml-auto mt-4">
               "The most critical infrastructure gap in Africa isn't technological. It's governance — and no one is treating it like the{" "}
               <span className="text-gold">systems problem</span> it actually is."
             </blockquote>
@@ -65,10 +70,10 @@ const About = () => {
         </div>
       </section>
 
-      {/* Founder Section — side by side video + connect */}
+      {/* Founder Bio */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 md:px-8">
-          <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center max-w-6xl mx-auto mb-16">
+          <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center max-w-6xl mx-auto">
             <div className="space-y-6">
               <div className="rounded-2xl overflow-hidden shadow-2xl">
                 <img src={founderPhoto} alt="Karenane E. Iyakoregha, Founder of Tarié" className="w-full h-auto object-cover" loading="lazy" width={800} height={1000} />
@@ -88,44 +93,6 @@ const About = () => {
               <p className="text-foreground font-bold text-lg">
                 That question became Tarié.
               </p>
-            </div>
-          </div>
-
-          {/* Video + Connect side by side */}
-          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-start max-w-5xl mx-auto">
-            {/* Video */}
-            <div>
-              <h3 className="text-2xl font-black text-foreground mb-6">Hear From the Founder</h3>
-              <div className="max-w-xs mx-auto md:mx-0 rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
-                <video
-                  controls
-                  preload="metadata"
-                  className="w-full h-full object-cover"
-                  poster={founderPhoto}
-                >
-                  <source src="/videos/founder-documentary.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </div>
-            </div>
-
-            {/* Connect */}
-            <div className="flex flex-col justify-center">
-              <h3 className="text-2xl font-black text-foreground mb-4">Connect With the Founder</h3>
-              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
-              </p>
-              <div className="flex flex-col gap-4">
-                <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
-                  Read on Medium
-                </a>
-                <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
-                  Follow on Substack
-                </a>
-                <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
-                  Join Tarié as a Volunteer
-                </Link>
-              </div>
             </div>
           </div>
         </div>
@@ -152,6 +119,45 @@ const About = () => {
               <p className="text-foreground font-bold">
                 Karenane believes that if governance is treated with the same rigor we apply to medicine, law, and engineering — with training pipelines, institutional memory, and modern tools — it can be transformed. And if it works in Nigeria, it can work across Africa.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Video + Connect side by side */}
+      <section className="py-20 md:py-28 bg-background">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-start max-w-5xl mx-auto">
+            <div>
+              <h3 className="text-2xl font-black text-foreground mb-6">Hear From the Founder</h3>
+              <div className="max-w-xs mx-auto md:mx-0 rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
+                <video
+                  controls
+                  preload="metadata"
+                  className="w-full h-full object-cover"
+                  poster={founderPhoto}
+                >
+                  <source src="/videos/founder-documentary.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+            <div className="flex flex-col justify-center">
+              <h3 className="text-2xl font-black text-foreground mb-4">Connect With the Founder</h3>
+              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
+                Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
+              </p>
+              <div className="flex flex-col gap-4">
+                <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
+                  Read on Medium
+                </a>
+                <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
+                  Follow on Substack
+                </a>
+                <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
+                  Join Tarié as a Volunteer
+                </Link>
+              </div>
             </div>
           </div>
         </div>
