@@ -48,24 +48,32 @@ const About = () => {
     <div className="min-h-screen">
       <Navbar />
 
-      {/* Hero + Quote — right-aligned with background image */}
+      {/* Hero — left-aligned with background image */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-20">
         <div className="absolute inset-0">
           <img src={heroBg} alt="" className="w-full h-full object-cover" width={1920} height={1080} />
           <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/70 to-forest-dark/40" />
         </div>
         <div className="container relative z-10 mx-auto px-4 md:px-8">
-          <div className="max-w-4xl ml-auto text-right">
+          <div className="max-w-4xl text-left">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-6">About Tarié</p>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-primary-foreground leading-tight mb-8">
-              Modernizing how citizens and government{" "}
-              <span className="text-gold">connect, communicate, and collaborate.</span>
+              Tarié bridges the gap between citizens and government —{" "}
+              <span className="text-gold">giving every voice a direct path to the leaders who serve them.</span>
             </h1>
-            <blockquote className="text-xl md:text-2xl font-black text-primary-foreground/80 leading-snug max-w-3xl ml-auto mt-4">
+          </div>
+        </div>
+      </section>
+
+      {/* Founder Quote */}
+      <section className="py-16 md:py-20 bg-forest-dark">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <blockquote className="text-xl md:text-2xl font-black text-primary-foreground/90 leading-snug">
               "The most critical infrastructure gap in Africa isn't technological. It's governance — and no one is treating it like the{" "}
               <span className="text-gold">systems problem</span> it actually is."
             </blockquote>
-            <p className="text-primary-foreground/50 mt-4 text-base">— Karenane E. Iyakoregha, Founder of Tarié</p>
+            <p className="text-primary-foreground/50 mt-6 text-base">— Karenane E. Iyakoregha, Founder of Tarié</p>
           </div>
         </div>
       </section>

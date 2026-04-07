@@ -46,9 +46,9 @@ const WaitlistSection = () => {
   return (
     <section id="waitlist" className="py-20 md:py-28 bg-sand">
       <div className="container mx-auto px-6 md:px-8">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
+        <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
           {/* Left - App Preview */}
-          <div className="order-2 md:order-1 flex justify-center">
+          <div className="order-2 md:order-1 flex justify-center pt-4 md:pt-0">
             <AppShowcase />
           </div>
 
