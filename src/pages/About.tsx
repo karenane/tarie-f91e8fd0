@@ -136,12 +136,15 @@ const About = () => {
         </div>
       </section>
 
-      {/* Video + Connect side by side */}
+      {/* Hear From & Connect With the Founder — merged */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 md:px-8">
-          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-start max-w-5xl mx-auto">
-            <div>
-              <h3 className="text-2xl font-black text-foreground mb-6">Hear From the Founder</h3>
+          <div className="max-w-5xl mx-auto">
+            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">The Founder</p>
+            <h2 className="text-3xl md:text-4xl font-black text-foreground leading-tight mb-12">
+              Hear From &amp; Connect With Karenane
+            </h2>
+            <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
               <div className="max-w-xs mx-auto md:mx-0 rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
                 <video
                   controls
@@ -153,24 +156,41 @@ const About = () => {
                   Your browser does not support the video tag.
                 </video>
               </div>
-            </div>
-            <div className="flex flex-col justify-center">
-              <h3 className="text-2xl font-black text-foreground mb-4">Connect With the Founder</h3>
-              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
-              </p>
-              <div className="flex flex-col gap-4">
-                <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
-                  Read on Medium
-                </a>
-                <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
-                  Follow on Substack
-                </a>
-                <Link to="/volunteer" className="inline-flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors">
-                  Join Tarié as a Volunteer
-                </Link>
+              <div>
+                <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
+                  Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
+                </p>
+                <div className="flex flex-col gap-4 max-w-sm">
+                  <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
+                    Read on Medium
+                  </a>
+                  <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
+                    Follow on Substack
+                  </a>
+                </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Vision */}
+      <section className="py-20 md:py-28 bg-primary">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">The Vision</p>
+            <h2 className="text-3xl md:text-5xl font-black text-primary-foreground leading-tight mb-6">
+              Development Reimagined
+            </h2>
+            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
+              Tarié is a governance innovation initiative built on a simple premise: governance is infrastructure, and infrastructure can be rebuilt. We are modernizing how government operates, how citizens participate, how leaders are developed before they serve and honored after, and how the hard-won lessons of one generation are passed deliberately to the next.
+            </p>
+            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
+              The old trains the young. The young innovates forward. And we measure everything — because we are committed not just to change, but to knowing whether it's actually working.
+            </p>
+            <p className="text-gold text-2xl font-black">
+              If it works in Nigeria, it works in Africa.
+            </p>
           </div>
         </div>
       </section>
@@ -204,27 +224,6 @@ const About = () => {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Vision */}
-      <section className="py-20 md:py-28 bg-primary">
-        <div className="container mx-auto px-4 md:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">The Vision</p>
-            <h2 className="text-3xl md:text-5xl font-black text-primary-foreground leading-tight mb-6">
-              Development Reimagined
-            </h2>
-            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
-              Tarié is a governance innovation initiative built on a simple premise: governance is infrastructure, and infrastructure can be rebuilt. We are modernizing how government operates, how citizens participate, how leaders are developed before they serve and honored after, and how the hard-won lessons of one generation are passed deliberately to the next.
-            </p>
-            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
-              The old trains the young. The young innovates forward. And we measure everything — because we are committed not just to change, but to knowing whether it's actually working.
-            </p>
-            <p className="text-gold text-2xl font-black">
-              If it works in Nigeria, it works in Africa.
-            </p>
           </div>
         </div>
       </section>
