@@ -137,7 +137,7 @@ const About = () => {
       </section>
 
       {/* Hear From & Connect With the Founder — merged */}
-      <section className="py-20 md:py-28 bg-sand">
+      <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 md:px-8">
           <div className="max-w-5xl mx-auto">
             <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">The Founder</p>
