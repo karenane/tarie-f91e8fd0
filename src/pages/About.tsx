@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import founderPhoto from "@/assets/founder-photo.jpg";
-import heroBg from "@/assets/hero-bg.jpg";
+import aboutHero from "@/assets/about-hero.jpg";
 import { Award, BookOpen, Users, Smartphone, Globe } from "lucide-react";
 
 const pillars = [
@@ -48,25 +48,29 @@ const About = () => {
     <div className="min-h-screen">
       <Navbar />
 
-      {/* Hero — left-aligned with background image */}
-      <section className="relative pt-24 pb-16 md:pt-32 md:pb-20">
-        <div className="absolute inset-0">
-          <img src={heroBg} alt="" className="w-full h-full object-cover" width={1920} height={1080} />
-          <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/70 to-forest-dark/40" />
-        </div>
-        <div className="container relative z-10 mx-auto px-4 md:px-8">
-          <div className="max-w-4xl text-left">
-            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-6">About Tarié</p>
-            <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-primary-foreground leading-tight mb-8">
-              Tarié bridges the gap between citizens and government —{" "}
-              <span className="text-gold">giving every voice a direct path to the leaders who serve them.</span>
-            </h1>
+      {/* Hero — side by side with image */}
+      <section className="pt-24 pb-16 md:pt-32 md:pb-20 bg-background">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center max-w-6xl mx-auto">
+            <div className="text-left">
+              <p className="text-primary font-bold tracking-widest uppercase text-sm mb-6">About Tarié</p>
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-foreground leading-tight mb-6">
+                Tarié bridges the gap between citizens and government —{" "}
+                <span className="text-primary">giving every voice a direct path to the leaders who serve them.</span>
+              </h1>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                We are modernizing how citizens and government connect, communicate, and collaborate — starting in Nigeria.
+              </p>
+            </div>
+            <div className="rounded-2xl overflow-hidden shadow-2xl">
+              <img src={aboutHero} alt="Nigerian cityscape at golden hour" className="w-full h-auto object-cover" width={1024} height={1024} />
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Founder Quote */}
-      <section className="py-16 md:py-20 bg-forest-dark">
+      {/* Founder Quote — standalone section */}
+      <section className="py-16 md:py-20 bg-primary">
         <div className="container mx-auto px-4 md:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <blockquote className="text-xl md:text-2xl font-black text-primary-foreground/90 leading-snug">
