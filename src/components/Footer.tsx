@@ -11,8 +11,6 @@ const Footer = () => {
           <div className="md:col-span-1">
             <img src={logo} alt="Tarié" className="h-12 brightness-0 invert mb-2" />
             <p className="text-gold font-bold text-sm tracking-wide mb-3">Development Reimagined</p>
-            <p className="text-primary-foreground/60 text-sm leading-relaxed mb-4">
-              Tarié bridges the gap between citizens and government — giving every voice a direct path to the leaders who serve them.
             </p>
           </div>
 
