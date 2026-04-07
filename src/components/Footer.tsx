@@ -11,7 +11,6 @@ const Footer = () => {
           <div className="md:col-span-1">
             <img src={logo} alt="Tarié" className="h-12 brightness-0 invert mb-2" />
             <p className="text-gold font-bold text-sm tracking-wide mb-3">Development Reimagined</p>
-            </p>
           </div>
 
           {/* Quick Links */}
