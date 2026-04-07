@@ -174,6 +174,27 @@ const About = () => {
         </div>
       </section>
 
+      {/* Vision */}
+      <section className="py-20 md:py-28 bg-primary">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">The Vision</p>
+            <h2 className="text-3xl md:text-5xl font-black text-primary-foreground leading-tight mb-6">
+              Development Reimagined
+            </h2>
+            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
+              Tarié is a governance innovation initiative built on a simple premise: governance is infrastructure, and infrastructure can be rebuilt. We are modernizing how government operates, how citizens participate, how leaders are developed before they serve and honored after, and how the hard-won lessons of one generation are passed deliberately to the next.
+            </p>
+            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
+              The old trains the young. The young innovates forward. And we measure everything — because we are committed not just to change, but to knowing whether it's actually working.
+            </p>
+            <p className="text-gold text-2xl font-black">
+              If it works in Nigeria, it works in Africa.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Five Pillars */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 md:px-8">
@@ -203,27 +224,6 @@ const About = () => {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Vision */}
-      <section className="py-20 md:py-28 bg-primary">
-        <div className="container mx-auto px-4 md:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">The Vision</p>
-            <h2 className="text-3xl md:text-5xl font-black text-primary-foreground leading-tight mb-6">
-              Development Reimagined
-            </h2>
-            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
-              Tarié is a governance innovation initiative built on a simple premise: governance is infrastructure, and infrastructure can be rebuilt. We are modernizing how government operates, how citizens participate, how leaders are developed before they serve and honored after, and how the hard-won lessons of one generation are passed deliberately to the next.
-            </p>
-            <p className="text-primary-foreground/80 text-lg leading-relaxed mb-6">
-              The old trains the young. The young innovates forward. And we measure everything — because we are committed not just to change, but to knowing whether it's actually working.
-            </p>
-            <p className="text-gold text-2xl font-black">
-              If it works in Nigeria, it works in Africa.
-            </p>
           </div>
         </div>
       </section>
