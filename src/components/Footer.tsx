@@ -4,22 +4,19 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer id="contact" className="bg-forest-dark py-16">
+    <footer id="contact" className="bg-forest-dark py-20">
       <div className="container mx-auto px-4 md:px-8">
-        <div className="grid md:grid-cols-4 gap-12">
+        <div className="grid md:grid-cols-4 gap-16">
           {/* Brand */}
           <div className="md:col-span-1">
             <img src={logo} alt="Tarié" className="h-12 brightness-0 invert mb-2" />
             <p className="text-gold font-bold text-sm tracking-wide mb-3">Development Reimagined</p>
-            <p className="text-primary-foreground/60 text-sm leading-relaxed mb-4">
-              Tarié bridges the gap between citizens and government — giving every voice a direct path to the leaders who serve them.
-            </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-primary-foreground font-bold mb-4">Quick Links</h3>
-            <div className="flex flex-col gap-2">
+            <h3 className="text-primary-foreground font-bold mb-5">Quick Links</h3>
+            <div className="flex flex-col gap-3">
               <Link to="/about" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">About Us</Link>
               <Link to="/services" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Our Services</Link>
               <Link to="/for-officials" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">For Officials</Link>
@@ -31,14 +28,14 @@ const Footer = () => {
 
           {/* Get Involved */}
           <div>
-            <h3 className="text-primary-foreground font-bold mb-4">Get Involved</h3>
-            <div className="flex flex-col gap-2">
+            <h3 className="text-primary-foreground font-bold mb-5">Get Involved</h3>
+            <div className="flex flex-col gap-3">
               <a href="/#waitlist" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Join App Waitlist</a>
               <Link to="/volunteer" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Volunteer With Us</Link>
               <a href="https://docs.google.com/forms/d/1d79suMxK02nxHKCEFFckFUsP8rkBNY428kVbYYj36pE/edit#responses" target="_blank" rel="noopener noreferrer" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Share Your Insight (Survey)</a>
             </div>
-            <h3 className="text-primary-foreground font-bold mb-3 mt-6">Follow Us</h3>
-            <div className="flex flex-col gap-2">
+            <h3 className="text-primary-foreground font-bold mb-4 mt-8">Follow Us</h3>
+            <div className="flex flex-col gap-3">
               <a href="https://www.instagram.com/usetarieapp/" target="_blank" rel="noopener noreferrer" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Instagram</a>
               <a href="https://x.com/usetarieapp" target="_blank" rel="noopener noreferrer" className="text-sm text-primary-foreground/60 hover:text-gold transition-colors">Twitter / X</a>
             </div>
@@ -46,11 +43,11 @@ const Footer = () => {
 
           {/* Contact */}
           <div>
-            <h3 className="text-primary-foreground font-bold mb-4">Contact Us</h3>
-            <div className="flex flex-col gap-3">
-              <a href="mailto:Contactus@tarie.org" className="flex items-center gap-2 text-sm text-primary-foreground/60 hover:text-gold transition-colors">
+            <h3 className="text-primary-foreground font-bold mb-5">Contact Us</h3>
+            <div className="flex flex-col gap-4">
+              <a href="mailto:karen@tarie.org" className="flex items-center gap-2 text-sm text-primary-foreground/60 hover:text-gold transition-colors">
                 <Mail className="w-4 h-4 shrink-0" />
-                Contactus@tarie.org
+                karen@tarie.org
               </a>
               <a href="tel:08147367461" className="flex items-center gap-2 text-sm text-primary-foreground/60 hover:text-gold transition-colors">
                 <Phone className="w-4 h-4 shrink-0" />
@@ -58,7 +55,7 @@ const Footer = () => {
               </a>
               <div className="flex items-start gap-2 text-sm text-primary-foreground/60">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
-                <span>Delta State, Nigeria</span>
+                <span>Nigeria</span>
               </div>
             </div>
           </div>
