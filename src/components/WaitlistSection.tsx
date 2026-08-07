@@ -45,23 +45,23 @@ const WaitlistSection = () => {
 
   return (
     <section id="waitlist" className="py-12 md:py-16 bg-sand">
-      <div className="container mx-auto px-6 md:px-8">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+      <div className="max-w-[1280px] mx-auto px-6 md:px-8">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-10 items-center">
           {/* Left - App Preview */}
-          <div className="order-2 md:order-1 flex justify-center pt-4 md:pt-0">
+          <div className="order-2 md:order-1 flex justify-center">
             <AppShowcase />
           </div>
 
           {/* Right - Form */}
           <div className="order-1 md:order-2">
-            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-3">100% Free • Coming Soon</p>
-            <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-4">
+            <p className="text-gold font-bold tracking-widest uppercase text-sm mb-2">100% Free • Coming Soon</p>
+            <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-3">
               Get Early Access to the Tarié Mobile App
             </h2>
-            <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
+            <p className="text-muted-foreground text-lg mb-3 leading-relaxed">
               The Tarié app is <strong className="text-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
             </p>
-            <p className="text-muted-foreground/70 text-sm mb-8">
+            <p className="text-muted-foreground/70 text-sm mb-6">
               Join the waitlist to get early access. Be among the first to experience a new era of civic engagement in Nigeria.
             </p>
 
