@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer id="contact" className="bg-gold py-20">
+    <footer id="contact" className="bg-background py-20">
       <div className="container mx-auto px-4 md:px-8">
         <div className="grid md:grid-cols-4 gap-16">
           {/* Brand */}
