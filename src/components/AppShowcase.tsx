@@ -23,7 +23,7 @@ const AppShowcase = () => {
 
   return (
     <div className="flex flex-col items-center">
-      <div className="relative w-60 md:w-72 h-[480px] md:h-[560px] overflow-hidden rounded-[2.5rem] shadow-2xl border-[6px] border-foreground/10 bg-foreground/5">
+      <div className="relative w-48 md:w-60 h-[400px] md:h-[480px] overflow-hidden rounded-[2.5rem] shadow-2xl border-[6px] border-foreground/10 bg-foreground/5">
         {screens.map((s, i) => (
           <img
             key={i}

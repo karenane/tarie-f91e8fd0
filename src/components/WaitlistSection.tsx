@@ -45,7 +45,7 @@ const WaitlistSection = () => {
 
   return (
     <section id="waitlist" className="py-[100px] bg-sand">
-      <div className="max-w-[1440px] mx-auto px-6 md:px-8">
+      <div className="max-w-[1440px] mx-auto px-[150px]">
         <div className="grid md:grid-cols-2 gap-4 md:gap-6 items-center">
           {/* Left - App Preview */}
           <div className="order-2 md:order-1 flex justify-center">
@@ -53,7 +53,7 @@ const WaitlistSection = () => {
           </div>
 
           {/* Right - Form */}
-          <div className="order-1 md:order-2 self-center">
+          <div className="order-1 md:order-2 max-w-[600px]">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-2">100% Free • Coming Soon</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-3">
               Get Early Access to
@@ -80,12 +80,12 @@ const WaitlistSection = () => {
                   placeholder="Enter your email address"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="flex-1 rounded-lg px-4 py-3 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-sm"
+                  className="max-w-[320px] w-full rounded-lg px-4 py-3 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-sm"
                 />
                 <button
                   type="submit"
                   disabled={loading}
-                  className="rounded-lg bg-primary px-6 py-3 text-sm font-bold text-primary-foreground hover:bg-forest-dark transition-colors shrink-0 disabled:opacity-50"
+                  className="rounded-lg bg-primary px-6 py-3 text-sm font-bold text-primary-foreground hover:bg-forest-dark transition-colors disabled:opacity-50"
                 >
                   {loading ? "Submitting..." : "Join Waitlist — Free"}
                 </button>
