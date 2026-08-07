@@ -59,7 +59,7 @@ const Services = () => {
           <img src={servicesHero} alt="" className="w-full h-full object-cover" width={1920} height={1080} />
           <div className="absolute inset-0 bg-gradient-to-r from-forest-dark/95 via-forest-dark/80 to-forest-dark/50" />
         </div>
-        <div className="container relative z-10 mx-auto px-4 md:px-8 py-20 md:py-28">
+        <div className="container relative z-10 mx-auto pl-[100px] pr-4 md:pr-8 py-20 md:py-28">
           <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">Our Services</p>
           <h1 className="text-4xl md:text-6xl font-black text-primary-foreground leading-tight mb-6">
             Reimagining how governance<br />
