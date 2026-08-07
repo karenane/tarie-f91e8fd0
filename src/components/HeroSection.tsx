@@ -2,14 +2,14 @@ import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-end pt-16 pb-0">
+    <section className="relative min-h-screen flex items-end pt-16 pb-[250px]">
       <div className="absolute inset-0">
         <img src={heroBg} alt="" className="w-full h-full object-cover" width={1920} height={1080} />
         <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/60 to-forest-dark/30" />
       </div>
 
       <div className="container relative z-10 mx-auto px-4 md:px-8 pb-8 md:pb-12">
-        <div className="max-w-4xl">
+        <div className="max-w-4xl md:pl-[150px]">
           <p className="text-gold font-bold tracking-[0.25em] uppercase text-sm mb-5 animate-fade-up">
             Development Reimagined
           </p>
