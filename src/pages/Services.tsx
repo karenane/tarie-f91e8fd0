@@ -139,7 +139,7 @@ const Services = () => {
       {/* CTA */}
       <section className="py-20 md:py-28 bg-gold">
         <div className="container mx-auto px-4 md:px-8 text-center">
-          <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-6">
+          <h2 className="text-3xl md:text-5xl font-black text-primary leading-tight mb-6">
             Ready to reimagine governance?
           </h2>
           <p className="text-foreground/80 text-lg mb-8 max-w-xl mx-auto">
