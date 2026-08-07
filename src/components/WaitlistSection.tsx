@@ -46,7 +46,7 @@ const WaitlistSection = () => {
   return (
     <section id="waitlist" className="py-12 md:py-16 bg-sand">
       <div className="max-w-[1440px] mx-auto px-6 md:px-8">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-10 items-center">
+        <div className="grid md:grid-cols-2 gap-4 md:gap-6 items-center">
           {/* Left - App Preview */}
           <div className="order-2 md:order-1 flex justify-center">
             <AppShowcase />
@@ -56,12 +56,14 @@ const WaitlistSection = () => {
           <div className="order-1 md:order-2 self-center">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-2">100% Free • Coming Soon</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-3">
-              Get Early Access to the Tarié Mobile App
+              Get Early Access to
+              <br />
+              the Tarié Mobile App
             </h2>
-            <p className="text-muted-foreground text-lg mb-3 leading-relaxed">
+            <p className="text-muted-foreground text-base mb-2 leading-relaxed">
               The Tarié app is <strong className="text-foreground">completely free</strong> for all Nigerians. Report issues, propose priorities, know your leaders, and engage directly with your government — all from your phone.
             </p>
-            <p className="text-muted-foreground/70 text-sm mb-6">
+            <p className="text-muted-foreground/70 text-sm mb-4">
               Join the waitlist to get early access. Be among the first to experience a new era of civic engagement in Nigeria.
             </p>
 
@@ -71,19 +73,19 @@ const WaitlistSection = () => {
                 <p className="text-muted-foreground mt-1">We'll notify you when the app is ready. Thank you for believing in a better Nigeria.</p>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
+              <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2">
                 <input
                   type="email"
                   required
                   placeholder="Enter your email address"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="flex-1 rounded-lg px-5 py-3.5 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-base"
+                  className="flex-1 rounded-lg px-4 py-3 bg-card border border-border text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary text-sm"
                 />
                 <button
                   type="submit"
                   disabled={loading}
-                  className="rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-primary-foreground hover:bg-forest-dark transition-colors shrink-0 disabled:opacity-50"
+                  className="rounded-lg bg-primary px-6 py-3 text-sm font-bold text-primary-foreground hover:bg-forest-dark transition-colors shrink-0 disabled:opacity-50"
                 >
                   {loading ? "Submitting..." : "Join Waitlist — Free"}
                 </button>
