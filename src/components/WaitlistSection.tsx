@@ -53,7 +53,7 @@ const WaitlistSection = () => {
           </div>
 
           {/* Right - Form */}
-          <div className="order-1 md:order-2">
+          <div className="order-1 md:order-2 self-center">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-2">100% Free • Coming Soon</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight mb-3">
               Get Early Access to the Tarié Mobile App
