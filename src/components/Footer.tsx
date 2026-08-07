@@ -4,13 +4,13 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer id="contact" className="bg-background py-20">
+    <footer id="contact" className="bg-gold py-20">
       <div className="container mx-auto px-4 md:px-8">
         <div className="grid md:grid-cols-4 gap-16">
           {/* Brand */}
           <div className="md:col-span-1">
              <img src={logo} alt="Tarié" className="h-12 mb-2" />
-            <p className="text-gold font-bold text-sm tracking-wide mb-3">Development Reimagined</p>
+             <p className="text-foreground font-bold text-sm tracking-wide mb-3">Development Reimagined</p>
           </div>
 
           {/* Quick Links */}

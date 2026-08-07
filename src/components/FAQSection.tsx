@@ -38,11 +38,11 @@ const faqs = [
 
 const FAQSection = () => {
   return (
-    <section id="faq" className="py-12 md:py-16 bg-gold">
+    <section id="faq" className="py-12 md:py-16 bg-background">
       <div className="container mx-auto px-4 md:px-8">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-foreground font-bold tracking-widest uppercase text-sm mb-3">FAQ</p>
+            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">FAQ</p>
             <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight">
               Frequently Asked Questions
             </h2>
@@ -50,11 +50,11 @@ const FAQSection = () => {
 
           <Accordion type="single" collapsible className="space-y-3">
             {faqs.map((faq, i) => (
-              <AccordionItem key={i} value={`item-${i}`} className="bg-white/90 rounded-xl border border-foreground/10 px-6">
+              <AccordionItem key={i} value={`item-${i}`} className="bg-card rounded-xl border border-border px-6">
                 <AccordionTrigger className="text-left font-bold text-foreground hover:text-primary text-base py-5">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-foreground/80 leading-relaxed pb-5">
+                <AccordionContent className="text-muted-foreground leading-relaxed pb-5">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>
