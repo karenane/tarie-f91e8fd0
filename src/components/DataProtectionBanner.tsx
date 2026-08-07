@@ -2,7 +2,7 @@ import { Shield, Lock, Users } from "lucide-react";
 
 const DataProtectionBanner = () => {
   return (
-    <section className="py-16 md:py-20 bg-primary">
+    <section className="py-10 md:py-14 bg-primary">
       <div className="container mx-auto px-4 md:px-8">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-primary-foreground/10 rounded-full px-4 py-1.5 mb-6">

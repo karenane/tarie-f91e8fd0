@@ -8,7 +8,7 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/60 to-forest-dark/30" />
       </div>
 
-      <div className="container relative z-10 mx-auto px-4 md:px-8 pb-16 md:pb-24">
+      <div className="container relative z-10 mx-auto px-4 md:px-8 pb-8 md:pb-12">
         <div className="max-w-4xl">
           <p className="text-gold font-bold tracking-[0.25em] uppercase text-sm mb-5 animate-fade-up">
             Development Reimagined

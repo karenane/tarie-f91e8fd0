@@ -36,7 +36,7 @@ const features = [
 
 const FeaturesSection = () => {
   return (
-    <section id="features" className="py-20 md:py-28 bg-sand">
+    <section id="features" className="py-12 md:py-16 bg-sand">
       <div className="container mx-auto px-4 md:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">App Features</p>

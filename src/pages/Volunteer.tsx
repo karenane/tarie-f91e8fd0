@@ -2,7 +2,6 @@ import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import volunteerHero from "@/assets/volunteer-hero.jpg";
 import { Heart, Users, Megaphone, Code } from "lucide-react";
 
 const reasons = [
@@ -77,19 +76,16 @@ const Volunteer = () => {
       <Navbar />
 
       {/* Hero */}
-      <section className="relative min-h-[60vh] flex items-center pt-16">
-        <div className="absolute inset-0">
-          <img src={volunteerHero} alt="" className="w-full h-full object-cover" width={1920} height={1080} />
-          <div className="absolute inset-0 bg-gradient-to-r from-forest-dark/95 via-forest-dark/80 to-forest-dark/50" />
-        </div>
+      <section className="relative min-h-[60vh] flex items-center pt-16 bg-forest-dark">
         <div className="container relative z-10 mx-auto px-4 md:px-8 py-20 md:py-28">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl text-center mx-auto">
             <p className="text-gold font-bold tracking-widest uppercase text-sm mb-4">Join Us Now</p>
             <h1 className="text-4xl md:text-6xl font-black text-primary-foreground leading-tight mb-6">
-              Don't just watch governance happen.{" "}
-              <span className="text-gold">Shape it.</span>
+              Don't just watch governance happen.
+              <br />
+              <span className="text-gold underline decoration-wavy decoration-gold underline-offset-4">Shape it.</span>
             </h1>
-            <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl leading-relaxed">
+            <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl leading-relaxed mx-auto">
               The policies that affect your rent, your roads, your security, your children's education — they're being made right now. You can wait for change, or you can build the systems that create it. Tarie is looking for volunteers who are ready to act.
             </p>
           </div>

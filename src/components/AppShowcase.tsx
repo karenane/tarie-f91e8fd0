@@ -32,15 +32,15 @@ const AppShowcase = () => {
             loading="lazy"
             width={512}
             height={1024}
-            className="absolute inset-0 w-full h-full object-cover transition-all duration-700 ease-in-out"
+            className="absolute inset-0 w-full h-full object-cover transition-all duration-500 ease-in-out"
             style={{
               opacity: i === current ? 1 : 0,
-              transform: i === current ? "translateX(0)" : "translateX(100%)",
+              transform: i === current ? "translateX(0) scale(1)" : "translateX(0) scale(0.95)",
             }}
           />
         ))}
       </div>
-      <p className="mt-4 text-sm font-bold text-primary-foreground/80 text-center min-h-[2rem] transition-all duration-500">
+      <p className="mt-4 text-sm font-bold text-foreground text-center min-h-[2rem] transition-all duration-500">
         {screens[current].label}
       </p>
       <div className="flex gap-2 mt-2">

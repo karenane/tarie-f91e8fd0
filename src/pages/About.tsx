@@ -5,44 +5,6 @@ import founderPhoto from "@/assets/founder-photo.jpg";
 import aboutHero from "@/assets/about-hero.jpg";
 import { Award, BookOpen, Users, Smartphone, Globe } from "lucide-react";
 
-const pillars = [
-  {
-    num: "①",
-    icon: BookOpen,
-    title: "A Leadership Pipeline for the Next Generation",
-    content:
-      "Tarie is institutionalizing a Political Science Leadership Development Programme — a structured, intensive training track for political science students, modelled after what law school is to lawyers and housemanship is to doctors. Students identify real community challenges, draft evidence-based policy proposals, and coordinate development initiatives with actual stakeholders — not in simulation, but in practice. The deliberate goal: a generation of technically equipped young leaders who are trained, ready, and choosing to stay in Nigeria and enter public service.",
-  },
-  {
-    num: "②",
-    icon: Award,
-    title: "Institutional Memory — Making Government Officials Human Again",
-    content:
-      "One of governance's most costly failures is that when a leader leaves office, everything they learned leaves with them. Former government officials will serve as trainers and mentors to students in the Leadership Development Programme for up to 10 years post-tenure — documenting their lessons, their mistakes, their advice, and ultimately their humanity. This keeps officials connected to people during their tenure, creates a living archive of governance knowledge, and begins to surface the systemic challenges that officials face so we can actually fix them.",
-  },
-  {
-    num: "③",
-    icon: Users,
-    title: "A New Professional Category: Civic Engineers",
-    content:
-      "Tarie is pioneering an entirely new job role at the intersection of technology, policy, and public service. Civic Engineers are trained political science graduates who work directly with government officials, aggregate and translate citizen feedback, and ensure that Tarie's technology enhances — rather than replaces — the human relationships at the core of governance. They are the connective tissue between citizens, leaders, and systems. This is the first wave of a professional category that does not yet formally exist in Nigeria.",
-  },
-  {
-    num: "④",
-    icon: Smartphone,
-    title: "Technology That Makes Democracy Accessible",
-    content:
-      "Voting on a development project. Proposing one. Earning recognition — and even employment opportunities — for an exceptional civic contribution. All of this, from a mobile device. Tarie's platform is designed to make democratic participation literal and tangible for everyday Nigerians — not an abstract civic duty, but an active, rewarded, visible role in shaping their own communities.",
-  },
-  {
-    num: "⑤",
-    icon: Globe,
-    title: "A Continent-Wide Conversation About Change",
-    content:
-      "How does Africa produce world-class talent, excellence, and innovation everywhere except within its own governance systems? Tarie is creating a dedicated channel — through the app and website — for citizens, thinkers, practitioners, and dreamers across Africa to share their ideas on what real change looks like and how it could work. We believe the intellectual capital to transform Africa already exists. We're building the infrastructure to collect, organize, and act on it.",
-  },
-];
-
 const About = () => {
   return (
     <div className="min-h-screen">
@@ -136,43 +98,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Hear From & Connect With the Founder — merged */}
-      <section className="py-20 md:py-28 bg-background">
-        <div className="container mx-auto px-4 md:px-8">
-          <div className="max-w-5xl mx-auto">
-            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">The Founder</p>
-            <h2 className="text-3xl md:text-4xl font-black text-foreground leading-tight mb-12">
-              Hear From &amp; Connect With Karenane
-            </h2>
-            <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
-              <div className="max-w-xs mx-auto md:mx-0 rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-foreground/10 bg-foreground/5 aspect-[9/16]">
-                <video
-                  controls
-                  preload="metadata"
-                  className="w-full h-full object-cover"
-                  poster={founderPhoto}
-                >
-                  <source src="/videos/founder-documentary.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </div>
-              <div>
-                <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                  Karenane writes on governance, systems thinking, and Africa's transformation. Follow her work, share your ideas, and join the conversation.
-                </p>
-                <div className="flex flex-col gap-4 max-w-sm">
-                  <a href="https://medium.com/@karenane" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg bg-foreground px-8 py-3.5 text-base font-bold text-background hover:opacity-90 transition-opacity">
-                    Read on Medium
-                  </a>
-                  <a href="https://substack.com/@karenane?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-lg border-2 border-border px-8 py-3.5 text-base font-bold text-foreground hover:bg-muted transition-colors">
-                    Follow on Substack
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+
 
       {/* Vision */}
       <section className="py-20 md:py-28 bg-primary">
@@ -195,38 +121,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Five Pillars */}
-      <section className="py-20 md:py-28 bg-background">
-        <div className="container mx-auto px-4 md:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <p className="text-primary font-bold tracking-widest uppercase text-sm mb-3">The Blueprint</p>
-            <h2 className="text-3xl md:text-5xl font-black text-foreground leading-tight">
-              The Five Pillars of Tarié
-            </h2>
-          </div>
 
-          <div className="max-w-4xl mx-auto space-y-8">
-            {pillars.map((p) => (
-              <div key={p.title} className="bg-card rounded-2xl p-8 md:p-10 border border-border shadow-sm">
-                <div className="flex items-start gap-5">
-                  <div className="shrink-0 w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center">
-                    <p.icon className="w-7 h-7 text-primary" />
-                  </div>
-                  <div>
-                    <p className="text-gold font-black text-lg mb-1">{p.num}</p>
-                    <h3 className="text-xl md:text-2xl font-bold text-foreground mb-4">
-                      {p.title.includes("Civic Engineers") ? (
-                        <>A New Professional Category: <span className="text-primary italic">Civic Engineers</span></>
-                      ) : p.title}
-                    </h3>
-                    <p className="text-muted-foreground leading-relaxed">{p.content}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <Footer />
     </div>
