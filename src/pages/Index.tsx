@@ -1,6 +1,5 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import AboutSection from "@/components/AboutSection";
 import UserGroupSection from "@/components/UserGroupSection";
 import FeaturesSection from "@/components/FeaturesSection";
 import DataProtectionBanner from "@/components/DataProtectionBanner";
@@ -13,7 +12,6 @@ const Index = () => {
     <div className="min-h-screen">
       <Navbar />
       <HeroSection />
-      <AboutSection />
       <UserGroupSection />
       <FeaturesSection />
       <DataProtectionBanner />
